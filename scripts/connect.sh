@@ -3,9 +3,6 @@
 AUTH_FILE="src/vpn-auth.txt"
 AUTH_STATE="playwright/.auth/user.json"
 
-# shellcheck source=/dev/null
-source .env
-
 # --- Helpers ---
 
 retrieve_vpn_credentials() {
@@ -15,7 +12,7 @@ retrieve_vpn_credentials() {
 }
 
 connect_vpn() {
-	echo "$SUDO_PASSWORD" | sudo -S openvpn --config client.ovpn --auth-user-pass "$AUTH_FILE" --daemon --log /var/log/open-vpn-connection.log
+	sudo openvpn --config client.ovpn --auth-user-pass "$AUTH_FILE" --daemon --log /var/log/open-vpn-connection.log
 }
 
 cleanup_auth() {
@@ -66,4 +63,5 @@ if connect_vpn; then
 fi
 
 echo "❌ VPN connection failed after retry. Check your config or network."
+
 exit 1
