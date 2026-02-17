@@ -22,7 +22,7 @@ Automate your OpenVPN connection workflow with one command. This tool uses [Play
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/vpn-connection.git
+git clone git@github.com:tchala120/vpn-connection.git
 cd vpn-connection
 ```
 
