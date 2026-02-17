@@ -1,6 +1,6 @@
 #!/bin/bash
 
-AUTH_FILE="vpn-auth.txt"
+AUTH_FILE="src/vpn-auth.txt"
 AUTH_STATE="playwright/.auth/user.json"
 
 # shellcheck source=/dev/null
