@@ -10,4 +10,4 @@ client.ovpn
 
 .env
 
-vpn-auth.txt
+**/vpn-auth.txt
